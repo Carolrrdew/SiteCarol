@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style2.css">
+    <title>Quiz página</title>
+</head>
+<body>
+    <h1 class="titulo">Feliz 4 meses, amor!</h1>
+    <div class="quiz-container">
+      <!-- Pergunta 1 -->
+      <div class="quiz-card active" id="q1">
+        <h2>Qual é o meu nome completo?</h2>
+        <input type="text" id="answer1" placeholder="Digite aqui...">
+        <button onclick="checkAnswer1()">Enviar</button>
+        <p class="error">Ops!</p>
+      </div>
+
+      <!-- Pergunta 2 -->
+      <div class="quiz-card" id="q2">
+        <h2>Quantos meses completamos hoje?</h2>
+        <input type="number" id="answer2" placeholder="Digite aqui...">
+        <button onclick="checkAnswer2()">Enviar</button>
+        <p class="error">Ops! 💖</p>
+      </div>
+
+      <!-- Pergunta 3 -->
+      <div class="quiz-card" id="q3">
+        <h2>Você me ama?</h2>
+        <button onclick="checkAnswer3()">Sim, claro 💕</button>
+      </div>
+
+      <!-- Pergunta 4 -->
+      <div class="quiz-card" id="q4">
+        <h2>Para qual time eu torço?</h2>
+        <div class="options">
+          <button >Santos</button>
+          <button class="right" onclick="nextCard('q5')">Palmeiras</button>
+        </div>
+        <p class="message"></p>
+      </div>
+
+      <!-- Mensagem final -->
+      <div class="quiz-card" id="q5">
+        <h2>Parabéns, amor! </h2>
+      </div>
+    </div>
+  </div>
+
+  <script src="../script/script.js"></script>
+  <div class="wrap">
+  <a href="../pages/terceirapag.html" class="button">Clique aqui</a>
+</div>
+
+</body>
+</html>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz 4 meses! 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* Reset e fonte */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: url('../img/amor.jpg') no-repeat center center fixed;
+      background-size: cover;
+      position: relative;
+      overflow: hidden;
+      background-size: 100% auto;
+    }
+
+
+    /* Card central */
+    .card {
+      position: relative;
+      z-index: 10;
+      max-width: 700px;
+      padding: 40px;
+      text-align: center;
+      color: #000000; /* Texto branco */
+      font-size: 1.2rem;
+      line-height: 1.6;
+      border-radius: 25px;
+      background: rgba(255, 192, 203, 0.25); /* Fundo rosa translúcido */
+      box-shadow: 0 0 30px rgba(255, 192, 203, 0.6), 0 0 60px rgba(255, 105, 180, 0.4);
+      animation: fadeIn 1s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Tornar o texto visível em fundo escuro */
+    .card p {
+      text-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+    .corner-image {
+  position: fixed;     
+  bottom: 20px;         
+  right: 5px;          
+  width: 330px;       
+  height: 200px;        
+  z-index: 20;         
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <!-- Card central -->
+  <div class="card">
+    <p>Oii meu amor, hoje completamos 4 meses. Quatro meses desde a minha maior certeza, querer ficar do seu lado todos os dias. Os meus dias ficam muito mais felizes por ter vc neles, eu sou muito mais feliz porque vc está comigo. Eu encontrei um menino inteligente, dedicado, amoroso, carinhoso, cuidadoso, lindo (nossa senhora, lindo dmais), que me faz rir, que me faz feliz, que me faz amar ele cada dia mais. As nossas linguagens do amor são diferentes rsrs, mas isso não impede de estarmos sempre juntos e de querer demonstrar o quanto é importante estar com vc pra mim. Eu te amo muito, minha melhor escolha, meu amor, minha vida, meu neném. Que venham muuuitos meses, são apenas 4 meses de uma vida!</p>
+  </div>
+  <img src="../img/ultima.jpg" alt="Imagem fofinha" class="corner-image">
+</body>
+</html>

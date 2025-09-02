@@ -1,0 +1,240 @@
+body{
+    background-image: url('../img/milkandmocha.jpg');
+    background-size: cover;   
+  background-attachment: fixed; 
+  position: relative;
+}
+
+.titulo{
+  text-align: center;  
+  margin-top: 10px;   
+  font-size: 3.6em;    
+  
+}
+/* Reset e fontes */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body, html {
+  height: 100%;
+  width: 100%;
+}
+
+.background {
+  background: linear-gradient(135deg, #FF9A9E 0%, #FAD0C4 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Título principal */
+.background h1 {
+  font-size: 3rem;
+  color: white;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* Quiz container */
+.quiz-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Cartões do quiz */
+.quiz-card {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  padding: 30px;
+  margin-bottom: 20px;
+  width: 100%;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.quiz-card.active {
+  display: flex;
+  animation: fadeIn 0.5s ease forwards;
+}
+
+.quiz-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+/* Perguntas */
+.quiz-card h2 {
+  margin-bottom: 20px;
+  color: #FF6F91;
+  text-align: center;
+}
+
+/* Inputs */
+.quiz-card input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #FF6F91;
+  margin-bottom: 20px;
+  width: 80%;
+  text-align: center;
+  font-size: 1em;
+}
+
+/* Botões */
+.quiz-card button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 15px;
+  background: #FF6F91;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.quiz-card button:hover {
+  background: #FF4D6D;
+  transform: scale(1.05);
+}
+
+/* Mensagens de erro */
+.quiz-card .error {
+  color: red;
+  margin-top: 10px;
+  display: none;
+  text-align: center;
+}
+
+/* Opções da última pergunta */
+.options {
+  display: flex;
+  gap: 20px;
+}
+
+.options button {
+  flex: 1;
+}
+
+/* Mensagem do hover errado */
+.options .wrong:hover + .message,
+.options .wrong:hover ~ .message {
+  color: red;
+  content: "Ainda não 😘";
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+/* Animação de fade */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+html, body {
+  height: 100%;
+}
+
+.wrap {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button {
+  min-width: 300px;
+  min-height: 60px;
+  display: inline-flex;
+  font-family: 'Nunito', sans-serif;
+  font-size: 22px;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+  text-align: center;
+  letter-spacing: 1.3px;
+  font-weight: 700;
+  color: #ffffff;
+  background: #150571;
+background: linear-gradient(90deg, rgba(0, 50, 178, 0.64)0%, rgba(32, 69, 164, 0.64) 100%);
+  border: none;
+  border-radius: 1000px;
+  box-shadow: 12px 12px 24px rgba(32, 69, 164, 0.64);
+  transition: all 0.3s ease-in-out 0s;
+  cursor: pointer;
+  outline: none;
+  position: relative;
+  padding: 10px;
+  }
+
+.button::before {
+content: '';
+  border-radius: 1000px;
+  min-width: calc(300px + 12px);
+  min-height: calc(60px + 12px);
+  border: 6px solid #4ba1fd;
+  box-shadow: 0 0 60px rgba(32, 69, 164, 0.64);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: all .3s ease-in-out 0s;
+}
+
+.button:hover, 
+.button:focus {
+  color: #313133;
+  transform: translateY(-6px);
+}
+
+.button:hover::before, 
+.button:focus::before {
+  opacity: 1;
+}
+
+.button::after {
+  content: '';
+  width: 30px; height: 30px;
+  border-radius: 100%;
+  border: 6px solid #0e1f8e;
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: ring 1.5s infinite;
+}
+
+.button:hover::after, 
+.button:focus::after {
+  animation: none;
+  display: none;
+}
+
+@keyframes ring {
+  0% {
+    width: 30px;
+    height: 30px;
+    opacity: 1;
+  }
+  100% {
+    width: 300px;
+    height: 300px;
+    opacity: 0;
+  }
+}
+
+
